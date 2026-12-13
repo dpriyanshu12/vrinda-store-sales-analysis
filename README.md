@@ -31,3 +31,9 @@ Gained practical experience in organizing retail sales data, building Pivot Tabl
 ## Project Type
 Personal learning project (tutorial-guided).
 
+
+## Dashboard Preview
+
+![Vrinda Store Annual Sales Dashboard] <img width="942" alt="Vrinda Store Annual Sales Dashboard" src="https://github.com/user-attachments/assets/0a38247c-6a40-4cdc-b2c8-d721f2ace7b1" />
+
+
